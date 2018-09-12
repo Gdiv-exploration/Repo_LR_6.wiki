@@ -1,0 +1,62 @@
+
+# PERTINENT INFORMATION DOCUMENT
+## A REPORT ON THE COURSE PROJECT OF ENGINEERING EXPLORATION COURSE
+                              By group: 6 (G)
+
+1. PROBLEM DEFINITION :
+Need statement (4): Unkal Lake in Hubli is suffering from various pollution issues. Hubli-Dharwad Municipal Corporation is looking for robot which automatically sails through and cleans the lake.
+
+1.1 INTRODUCTION:
+Unkal Lake, which once supplied drinking water to the city, is fast getting polluted due to excess discharge of sewage into the lake from surrounding places. 
+Even though the district administration and HDMC authorities have taken up the work, it's still going at a snail's pace. The lake's condition is so pathetic that most of the people who are residing in Unkal have started using the water to wash their clothes, utensils and buffaloes. 
+
+Water is being contaminated due to excess release of sewage from Navangar, Byaridevarkoppa and other surrounding places. Unkal Lake is one among the few-survived lakes in twin cities. This lake is spread across 200 acres of land but most of it has been encroached upon. 
+
+The unmindful act of people who are dumping garbage, waste and washing clothes has spoilt the lake's beauty. The lake, in spite of being located on the Hubli-Dharwad main road, has been neglected for many years. 
+
+When environmentalists and localities raised their concern over the condition, HDMC and the district administration have decided to give a facelift to the lake. They started the cleaning last year but the work is still incomplete. No step has been taken to desalt the lake and make it free from sewage.
+
+### PROBLEM FACED BY UNKAL LAKE
+
+### 1. SEWAGE
+
+
+![Sewage in a lake.](https://aquascape.net/wp-content/uploads/2018/07/3448699_orig-300x225.jpg)
+
+Sewage in a lake.
+
+
+### 2. WEEDS
+
+![Weeds in a lake.](https://scugoglakestewards.com/wp-content/uploads/2013/01/July-17-06-300x225.jpg)
+
+Weeds in a lake.
+
+### 3. GARBAGE
+
+![Garbage in a lake.](https://aquascape.net/wp-content/uploads/2018/07/3448699_orig-300x225.jpg)
+
+Garbage in a lake.
+
+## EXISTING SOLUTIONS TO THE PROBLEMS
+
+### 1. AERATION:
+Aeration in a pond provides many benefits. A well-aerated pond will have less algae growth. It will also reduce odours caused by anaerobic conditions. There are many ways to help aerate my pond. Waterfalls or commonly used floating fountains will provide some aeration. However, this requires lots of capital and man-power.
+
+![Air bubble technology](http://www.hydrotechnik-luebeck.de/wp-content/uploads/2014/11/Diagramm-Bel%C3%BCftung-Icon.jpg)
+
+One of Aeration technique.
+
+### 2. BACTERIAL TREATMENTS:
+Bacteria break down muck and sludge and reduce the nutrient load in the water, thus reducing algae and aquatic weeds. Reduced sludge levels greatly improve water quality with lake water. The bacteria will also greatly reduce odours from the pond. But the chemicals turn out to be harmful to the aquatic life.
+
+![Bacterial treatment](http://lake-savers.com/wp-content/uploads/2013/03/feature-repair.jpg)
+
+Bacterial Treatment
+
+### 3. POND-DYE:
+Pond dye limits the sunlight penetrating the water, thereby reducing growth of algae and aquatic weeds. 
+
+![Pond dye](https://storage.googleapis.com/daily-wp-uploads/1/2015/12/Farminton-Pond-696x522.jpg)
+
+Pond-Dye.
