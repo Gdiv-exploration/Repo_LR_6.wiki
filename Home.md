@@ -41,7 +41,7 @@ Garbage in a lake.
 ## EXISTING SOLUTIONS TO THE PROBLEMS
 
 ### 1. AERATION:
-Aeration in a pond provides many benefits. A well-aerated pond will have less algae growth. It will also reduce odours caused by anaerobic conditions. There are many ways to help aerate my pond. Waterfalls or commonly used floating fountains will provide some aeration. However, this requires lots of capital and man-power.
+Aeration in a pond provides many benefits. A well-aerated pond will have less algae growth. It will also reduce odors caused by anaerobic conditions. There are many ways to help aerate my pond. Waterfalls or commonly used floating fountains will provide some aeration. However, this requires lots of capital and man-power.
 
 ![Air bubble technology](http://www.hydrotechnik-luebeck.de/wp-content/uploads/2014/11/Diagramm-Bel%C3%BCftung-Icon.jpg)
 
@@ -60,3 +60,9 @@ Pond dye limits the sunlight penetrating the water, thereby reducing growth of a
 ![Pond dye](https://storage.googleapis.com/daily-wp-uploads/1/2015/12/Farminton-Pond-696x522.jpg)
 
 Pond-Dye.
+
+
+|PROTOTYPE|FUNCTIONS|COST|DIMENSIONS|MECHANISMS|COMPONENTS|DRAWBACKS|
+|---------|---------|----|----------|----------|----------|---------|
+|1.Aquatic Robot System|(1)Automatically senses and collects pollutants.(2)Monitors the water quality.|.......|1154mm*559mm*294|(1)Track belt system.(2)Sensors to sense other objects such as big rocks.(3) Motors to run the propellers and track belt.|(1)Propellers.(2)Track belt.(3)Sensors.(4)Motors.|1.Cannot operate in lakes covered with thick weeds.(2)Less battery backup.|
+|2.Autonomous surface vehicle for water quality monitering|(1)
