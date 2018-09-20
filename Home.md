@@ -67,3 +67,12 @@ Pond-Dye.
 |1.Aquatic Robot System|(1)Automatically senses and collects pollutants.(2)Monitors the water quality.|.......|1154mm*559mm*294|(1)Track belt system.(2)Sensors to sense other objects such as big rocks.(3) Motors to run the propellers and track belt.|(1)Propellers.(2)Track belt.(3)Sensors.(4)Motors.|1.Cannot operate in lakes covered with thick weeds.(2)Less battery backup.|
 |2.Autonomous surface vehicle for water quality monitoring|(1)Is able to sense the water quality.|.........|.......................................|(1)Sensors to collect data.(2)Motors to run the robot.|(1)Sensors.(2)Motors.(3)Solar cell to charge.|(1)Cannot operate in lakes covered with thick weeds.|
 |3. Ro-Boat an autonomous river cleaning robot|(1)High powered dozer to facilitate heavy lifting.(2)Is able to lift objects of variable sizes.(3)Works as a hovercraft.|.........|.............................|(1)Dozers to collect heavy objects.(2) Motors to run the dozers as well as fans.|(1)Dozer fans.(2)Fans.(3)Motors.|(1)Cannot cut weeds.(2)Is not effective if object are large and wide.|
+
+
+### REFERENCES:
+1. http://www.hydrotechnik-luebeck.de/en/aeration/deep-water-aeration/
+2. https://naturalake.com/product/natures-blend/
+3. https://canadianpond.ca/product/bacterius-concentrated-liquid-aquatic-dye/
+4. https://www.researchgate.net/publication/268471526_Aquatic_multi-robot_system_for_lake_cleaning
+5. http://www.araa.asn.au/acra/acra2009/papers/pap155s1.pdf
+6. https://www.youtube.com/watch?v=j49T4-yNe80
