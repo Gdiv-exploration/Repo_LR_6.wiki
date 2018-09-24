@@ -1,0 +1,39 @@
+ED 1 TEMPLATE
+A REPORT ON THE COURSE PROJECT OF ENGINEERING EXPLORATION
+BY GROUP 6(G)
+
+designers:group 6(Anirudh,Sumedh,Poornima,Souperni)
+1.Clients:Exploration staff
+2.Users:Muncipal corporation Hubli(HDMC)
+
+NEED STATEMENT:(4).unkal lake in hubli is suffering from various pollution issues.hubli-dharwad municipal corporation is looking for robot which automatically sails through and cleans unkal lake...
+
+|questions such as|this question helps the designer to|
+|-----------------|-----------------------------------|
+|1. what should be the dimensions of the robots?||
+|2.what is the task expected by the robot?|Establish clients objectives|
+|3.what is the budgets set for the robot?||
+|4.are there any specific materials the robot must be made of?|Identify clients contrasts|
+|5.what must be the battery life of the robot?||
+|6.what must be the storage capacity?||
+|7.how should be the robot controlled?|establish functions|
+|8.how it works?||
+
+Obtain the information through basic survey and customer interaction and arrive at requirements
+
+|Observation from lit survey|requirements|
+|---------------------------|------------|
+|1.most of the lakes are covered by algae and thick weeds.which require lot of man power to maintain|shredder or cutter|
+|2.since unkal lake is large around 200 meters square.it would require a lot power to operate|long battery life/large battery|
+
+1.1 Identify clients objectives
+step 1.:prepare a list of design objectives
+
+|SI No.|objectives|
+|------|----------|
+|1|high collecting capacity|
+|2|shredder/cutter to cut thick  weeds|
+|3|long battery life|
+|4|high maneuverability|
+
+  
