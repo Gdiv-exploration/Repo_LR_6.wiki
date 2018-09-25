@@ -13,15 +13,7 @@ NEED STATEMENT:(4).unkal lake in hubli is suffering from various pollution issue
 |1. what should be the dimensions of the robots?||
 |2.what is the task expected by the robot?|Establish clients objectives|
 |3.what is the budgets set for the robot?||
-|4.are there any specific materials the robot must be made of?|Identify clients contrasts|
-
-Rank the objectives in order of decresing value of importance and the list is:
-1.Long battery life.
-2.Shredder/cutter .
-3.High manuverability.
-4.High collecting capacity.
-
-Based on the information gathered through interaction with clients,initial survey and completing phase 1.1 the problem definition is formulated as follows
+|4.are there any specific materials the robot must be made of?|Identify clients constraints|
 |5.what must be the battery life of the robot?||
 |6.what must be the storage capacity?||
 |7.how should be the robot controlled?|establish functions|
