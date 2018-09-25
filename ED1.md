@@ -48,7 +48,7 @@ priority among various objectives through a technique called pair-wise compariso
 
 Rank of objectives in order of decresing value of importance and the list is:
 
-1.Long battery life.
-2.Shredder/cutter.
-3.High maneuverability.
-4.High collecting capacity.
+1.Long battery life
+2.Shredder/cutter
+3.High maneuverability
+4.High collecting capacity
