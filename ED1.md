@@ -36,4 +36,12 @@ step 1.:prepare a list of design objectives
 |3|long battery life|
 |4|high maneuverability|
 
-  
+  1.2 Prioritize the identified design objectives 
+priority among various objectives through a technique called pair-wise comparison chart(PCC)
+
+|objectives|high collecting capacity|shredder/cutter to cut thick weeds|long battery life|high maneuverability|total|
+|----------|------------------------|----------------------------------|-----------------|--------------------|-----|
+|high collecting capacity|----------|1|1|1|3|
+|shredder/cutter to cut thick weeds|o|-------|1|0|1|
+|long battery life|0|0|-------|0|0|
+|High manuverability|0|1|1|-------|2|
