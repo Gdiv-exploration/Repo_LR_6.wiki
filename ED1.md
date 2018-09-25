@@ -45,3 +45,10 @@ priority among various objectives through a technique called pair-wise compariso
 |shredder/cutter to cut thick weeds|o|-------|1|0|1|
 |long battery life|0|0|-------|0|0|
 |High manuverability|0|1|1|-------|2|
+
+Rank of objectives in order of decresing value of importance and the list is:
+
+1.Long battery life.
+2.Shredder/cutter.
+3.High maneuverability.
+4.High collecting capacity.
