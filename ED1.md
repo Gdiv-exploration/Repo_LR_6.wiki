@@ -56,5 +56,18 @@ Rank of objectives in order of decresing value of importance and the list is:
 Based on the information gathered through interaction with clients and completing phase 1.1 the problem definition is formulated as follows
 
 |Design a robot with high battery life,manuverability and a shredder/cutter which can sails through the lake and collect waste /pollutants and cut weeds|
-|------------------------------------------------------------------------------------------------------------------------
--------------------------------|
+|------------------------------------------------------------------------------------------------------------------------|
+
+Constraints are as follows:
+1.storage capasity
+2.battery life
+
+|design a robot with high battery life,manuverability,storage capacity and a shredder/cutter which can sail through the lake and collect waste/pollutants and cut weeds|
+|----------------------------------------------------------------------------------------------------------------------|
+
+Functions are as follows:
+1.Cut the weeds
+2.Collect waste
+
+|Design a robot that should be able to collect floating waste and cleans the lake without harming other animals .the device should be able continuously work for long hours.the machine should automatically sail,cleans and collect all garbage and stored it .its weight should not exeed 5kg and cost must not exceed rupees 4000|
+|-------------------------------------------------------------------------------------------------------------------| 
