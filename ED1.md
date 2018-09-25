@@ -52,3 +52,9 @@ Rank of objectives in order of decresing value of importance and the list is:
 2.Shredder/cutter
 3.High maneuverability
 4.High collecting capacity
+
+Based on the information gathered through interaction with clients and completing phase 1.1 the problem definition is formulated as follows
+
+|Design a robot with high battery life,manuverability and a shredder/cutter which can sails through the lake and collect waste /pollutants and cut weeds|
+|------------------------------------------------------------------------------------------------------------------------
+-------------------------------|
