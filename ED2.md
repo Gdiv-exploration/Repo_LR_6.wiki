@@ -1,0 +1,73 @@
+DESIGNER:Group 6(Anirudh,Sumedh,Poornima,Souparni)
+1. Clients:Exploration staff
+1. Users:Muncipal corporation Hubli(HDMC)
+
+NEED STATEMENT:(4).unkal lake in hubli is suffering from various pollution issues.hubli-dharwad municipal corporation is looking for robot which automatically sails through and cleans unkal lake...
+
+|questions such as|this question helps the designer to|
+|-----------------|-----------------------------------|
+|1. what should be the dimensions of the robots?||
+|2.what is the task expected by the robot?|Establish clients objectives|
+|3.what is the budgets set for the robot?||
+|4.are there any specific materials the robot must be made of?|Identify clients constraints|
+|5.what must be the battery life of the robot?||
+|6.what must be the storage capacity?||
+|7.how should be the robot controlled?|establish functions|
+|8.how it works?||
+
+Obtain the information through basic survey and customer interaction and arrive at requirements
+
+|Observation from lit survey|requirements|
+|---------------------------|------------|
+|1.most of the lakes are covered by algae and thick weeds.which require lot of man power to maintain|shredder or cutter|
+|2.since unkal lake is large around 200 meters square.it would require a lot power to operate|long battery life/large battery|
+
+1.1 Identify clients objectives
+step 1.:prepare a list of design objectives
+
+|SI No.|objectives|
+|------|----------|
+|1|high collecting capacity|
+|2|shredder/cutter to cut thick  weeds|
+|3|long battery life|
+|4|high maneuverability|
+
+  1.2 Prioritize the identified design objectives 
+priority among various objectives through a technique called pair-wise comparison chart(PCC)
+
+|objectives|high collecting capacity|shredder/cutter to cut thick weeds|long battery life|high maneuverability|total|
+|----------|------------------------|----------------------------------|-----------------|--------------------|-----|
+|high collecting capacity|----------|1|1|1|3|
+|shredder/cutter to cut thick weeds|o|-------|1|0|1|
+|long battery life|0|0|-------|0|0|
+|High manuverability|0|1|1|-------|2|
+
+Rank of objectives in order of decresing value of importance and the list is:
+
+* Long battery life
+* Shredder/cutter
+* High maneuverability
+* High collecting capacity
+ ## 1.2 Prioritize the identified design objectives.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rank the objectives in the order of decreasing value of importance and the list is:
+1. Long battery life.
+2. Shredder/cutter.
+3. High manuverability.
+4.High collecting capacity.
+
+Problem statement 1.1:
+Design a robot with high battery life, manuverability which can sail through the lake and collect weeds or pollutants and cut weeds.
