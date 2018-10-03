@@ -127,7 +127,54 @@ Design a robot that should be able to collect floating waste & clean the lake wi
 
 
 2.2 List the inputs,putputs of the system and represent Black box model
-|   INPUTS            |OUTPUTS|
+
+| INPUTS|OUTPUTS|
+|-------|-------|
+|Data:code/Commands|Data:Tracking data|
+|Material:--|Material:Waste/pollutant|
+|Energy:batteries/cells|Energy:Movement/Motors|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|--------|------|------|------|------|
+|1.      |      |      |      |      |
+|2.      |      |      |      |      |
+|3.      |      |      |      |      |
+|4.      |      |      |      |      |
+
+
 
 
 
