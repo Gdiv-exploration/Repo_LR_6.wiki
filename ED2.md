@@ -87,3 +87,48 @@ Functions are as follows:
 
 |Design a robot that should be able to collect floating waste and cleans the lake without harming other animals .the device should be able continuously work for long hours.the machine should automatically sail,cleans and collect all garbage and stored it .its weight should not exceed 5kg and cost must not exceed rupees 4000|
 |-------------------------------------------------------------------------------------------------------------------| 
+Problem statement 1.2
+Design a robot with high battery life,manuverability storage capacity & a cutter which can sail through the lake and collect waters/pollutants and cut the weeds.
+|-------------------------------------------------------------------------------------------------------------------|
+Problem statement 1.3
+Design a robot that should be able to collect floating waste & clean the lake without harming the qauatic animals.The device should be able continously work for longer hours.The machine should automatically sail,cleans & collect all garbage & store it.Its weight should not exceed 5 kgs & cost not exceed rupees 4000.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2.2 List the inputs,putputs of the system and represent Black box model
+|   INPUTS            |OUTPUTS|
+
+
+
+
