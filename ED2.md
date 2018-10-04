@@ -174,8 +174,89 @@ Design a robot that should be able to collect floating waste & clean the lake wi
 |3.      |      |      |      |      |
 |4.      |      |      |      |      |
 
+Phase 2: Conceptual design
+List of identified functions
+1.
+2.
+3.
+4.
+
+2.1.1 List the tasks associated with each of the functions as indicated in the use case diagrams
+   | Function 1 |                     |  Function 2 |
+   |____________|                     |_____________|
+   |            |                     |             |
+   |            |                     |             |
+   |            |                     |             |
+   |            |                     |             |
+
+2.3 Write the glass box representation of the system in terms of functional blocks 
+(represent material, eneregy, and data interaction with different colours)
 
 
+Task 2.4 Complete the morphological chart by exploring the other alternative means of the achieving the function
+(You are allowed to use internet to explore means)
+
+|                 |                  |                  |                   |                  |
+| FUNCTION        |   Mean 1         |  Mean 2          |   Mean 3          |     Mean 3       |
+|_________________|__________________|__________________|___________________|__________________| 
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+|                 |                  |                  |                   |                  |
+
+Problem statement version 1.1
+Design a robot with high battery life, manuverability and a shedder which can sail through the lake and collect weeds\pollutants and cut weeds 
+
+1.5 Identify constraints 
+1. Storage capacity
+2. Battery life
+3.
+
+Problem statement version 1.2
+Design a robot with high battery life, mannuverability storage capacity and a cutter which can sail through the lake and collect water\pollutants and cut weeds
+
+Concept 1
+         Advantage                                 Disadvantage  
+   1) mobility                              1)light weight
+   2) able to collect waste                 2) less storage capacity
+   3)cut\shredder weeds                     3)small size
+
+The robot is able to cut the weeds as well as collect the weeds and also collects the waste .the track belt system helps to remove the waste from the surface and collects them in the mesh. The cutter shedder helps in cutting weeds. It has propeller .it is a remote controlled system
+
+
+Concept 2
+          Advantage                              Disadvantage
+    1) cut the weeds                       1)It is light weight
+    2)mobility                             2)it is smaller size
+    3)It leaves large area to clean        3)once it can run for only 5 to 6 hrs
+
+this machine is used to cut the weeds in the large quantity and it will b dumped in the waste box and the cost is low because of the specified rate constraints is done to develop the robot to work efficiently according to the given parameters.Generally the cutting machine is actuated by the DC motor. thought the radio wave trasmission the robot is automatically controlled on sensor, micro controller and also LED display
+
+
+Concept 3
+
+1) Waste detectors detects the waste and open the collector wall, then collects the wastes 
+2) Water spray sprays the extra water present in the collectors 
+3) When collector is filled then waste filling detectors gives information to the user 
+4) It is wireless and low weight robot
+
+
+Concept 4
+1) Pubber helps in the movement of every part of the machine 
+2) Air proportion fan detects the waste materials 
+3) Waste collector collects the waste materials
+
+ 
 
 
 
