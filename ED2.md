@@ -76,14 +76,14 @@ Rank the objectives in the order of decreasing value of importance and the list 
 
 Constraints are as follows:
 1. storage capacity
-1. battery life
+2).battery life
 
 |Design a robot with high battery life,maneuverability,storage capacity and a shredder/cutter which can sail through the lake and collect waste/pollutants and cut weeds|
 |----------------------------------------------------------------------------------------------------------------------|
 
 Functions are as follows:
 1. Cut the weeds
-1. Collect waste
+2).Collect waste
 
 |Design a robot that should be able to collect floating waste and cleans the lake without harming other animals .the device should be able continuously work for long hours.the machine should automatically sail,cleans and collect all garbage and stored it .its weight should not exceed 5kg and cost must not exceed rupees 4000|
 |-------------------------------------------------------------------------------------------------------------------| 
@@ -183,14 +183,14 @@ List of identified functions
 
 2.1.1 List the tasks associated with each of the functions as indicated in the use case diagrams
    | Function 1 |                     |  Function 2 |
-   |____________|                     |_____________|
-   |            |                     |             |
+   |------------|                     |-------------|
+   |------------|                     |-------------|        
    |            |                     |             |
    |            |                     |             |
    |            |                     |             |
 
 2.3 Write the glass box representation of the system in terms of functional blocks 
-(represent material, eneregy, and data interaction with different colours)
+(represent material, energy, and data interaction with different colours)
 
 
 Task 2.4 Complete the morphological chart by exploring the other alternative means of the achieving the function
