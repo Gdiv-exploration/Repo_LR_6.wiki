@@ -3,10 +3,12 @@
 ## A REPORT ON THE COURSE PROJECT OF ENGINEERING EXPLORATION COURSE
                               By group: 6 (G)
 
-1. PROBLEM DEFINITION :
+**1. PROBLEM DEFINITION :**
+
 Need statement (4): Unkal Lake in Hubli is suffering from various pollution issues. Hubli-Dharwad Municipal Corporation is looking for robot which automatically sails through and cleans the lake.
 
-1.1 INTRODUCTION:
+**1.1 INTRODUCTION:**
+
 Unkal Lake, which once supplied drinking water to the city, is fast getting polluted due to excess discharge of sewage into the lake from surrounding places. 
 Even though the district administration and HDMC authorities have taken up the work, it's still going at a snail's pace. The lake's condition is so pathetic that most of the people who are residing in Unkal have started using the water to wash their clothes, utensils and buffaloes. 
 
