@@ -1,3 +1,7 @@
+### 2.1 Use-Case diagram:
+
+![Use case diagram](https://user-images.githubusercontent.com/42719191/47158087-7ae7a280-d308-11e8-94cd-45d3e3023105.PNG)
+
 ### 2.1.1 Functions:
 
 |Function 1|Function 2|Function 3|
