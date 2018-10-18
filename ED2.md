@@ -1,0 +1,77 @@
+### 2.1.1 Functions:
+
+|Function 1|Function 2|Function 3|
+|----------|----------|----|
+|Move|Detection of waste|Detect obstacles|
+|Maneuver|Collecting waste|Dodge obstacles|
+
+### 2.2 Black Box Representation:
+
+|Inputs|Outputs|
+|----|----|
+|**MATERIAL:**|**MATERIAL:** Waste/Pollutants|
+|**DATA:** Command/Order|**DATA:** Tracking system|
+|**ENERGY:** Battery/Current energy|**ENERGY:** Movement/Sound|
+
+### 2.3 Glass Box Representation:
+
+### 2.4 Morphological Chart:
+|Function|Mean 1|Mean 2|Mean 3|mean 4|
+|---|----|----|----|----|
+|**1.SENSOR**|IR Sensor|------|------|------|
+|**2.MOVEMENT**|Propellers|Wheels|Rudder|Track-Belt|
+|**3.COLLECTION**|Container|Mesh|------|------|
+
+### 2.5 Solutions for Defined Problem Definitions:
+
+### Concept 1 -
+**Description:**
+1.	The machine is used to cut the weeds in large quantities and it will be dumped in the waste box.
+2.	Through the radio waves transmission, the robot is autonomously controlled.
+3.	It has sensors that can detect the waste and the weeds.
+
+
+### Concept 2 -
+**Description:**
+1.	Waste detector detects the waste and opens the collector wall then collects the waste.
+2.	Mesh removes extra water from the collector.
+3.	When the collector was filled then the sensor gives information to the user.
+
+
+### Concept 3 -
+**Description:**
+1.	Detects the waste and moves towards it.
+2.	The track-belt system collects the waste and stores it in a mesh.
+3.	Cutters cut the mesh.
+4.	Is highly mobile.
+
+
+### Concept 4 -
+**Description:**
+1.	The robotic arm of the machine collects the waste and dumps it in the collector.
+2.	The cost of the robot is not too expensive.
+
+### 2.6 Concept Selection
+**2.6.1 Weight-age of each of the Objectives**
+
+|Objectives|Weightage|
+|---|---|
+|1. **EFFECTIVENESS**|09|
+|2. **EASE OF USE**|05|
+|3. **COST**|05|
+|4. **PORTABILITY**|06|
+|5. **SAFETY**|03| 
+
+### 2.6.2 PUG Chart:
+|Objectives|Design Idea 1|Design Idea 2|Design Idea 3|design Idea 4|
+|---|---|---|---|---|
+|**Effectiveness**|-|-|Datum|-|
+|**Ease Of Use**|+|+|Datum|-|
+|**Cost**|- -|-|Datum|-|
+|**portability**|++|Datum|+|
+|**Safety**|+|+|Datum|+|
+|**+ Score**|14|14|-| 09|
+|**- Score**|19|14|-| 19|
+|**Total**|-5|0|-|-10|
+
+**The best concept is :** **_Concept 3_**
