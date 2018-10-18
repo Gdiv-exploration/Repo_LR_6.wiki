@@ -62,6 +62,9 @@
 
 
 ### Concept 4 -
+
+![](https://user-images.githubusercontent.com/42719191/47159536-b637a080-d30b-11e8-98bc-816f879aeb5f.PNG)
+
 **Description:**
 1.	The robotic arm of the machine collects the waste and dumps it in the collector.
 2.	The cost of the robot is not too expensive.
