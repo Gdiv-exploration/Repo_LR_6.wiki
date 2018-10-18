@@ -17,6 +17,8 @@
 |**DATA:** Command/Order|**DATA:** Tracking system|
 |**ENERGY:** Battery/Current energy|**ENERGY:** Movement/Sound|
 
+![Black-Box](https://user-images.githubusercontent.com/42719191/47158302-f8abae00-d308-11e8-8a75-a4a65f2398b8.PNG)
+
 ### 2.3 Glass Box Representation:
 
 ### 2.4 Morphological Chart:
