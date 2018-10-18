@@ -21,6 +21,8 @@
 
 ### 2.3 Glass Box Representation:
 
+![Glass-Box](https://user-images.githubusercontent.com/42719191/47158381-2abd1000-d309-11e8-8406-1b5ad510827f.PNG)
+
 ### 2.4 Morphological Chart:
 |Function|Mean 1|Mean 2|Mean 3|mean 4|
 |---|----|----|----|----|
