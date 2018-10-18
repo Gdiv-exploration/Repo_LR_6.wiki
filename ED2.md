@@ -42,6 +42,8 @@
 
 
 ### Concept 2 -
+![](https://user-images.githubusercontent.com/42719191/47159200-f0547280-d30a-11e8-96a1-cafa551e488c.PNG)
+
 **Description:**
 1.	Waste detector detects the waste and opens the collector wall then collects the waste.
 2.	Mesh removes extra water from the collector.
