@@ -73,8 +73,9 @@ Constraints are as follows:
 |----------------------------------------------------------------------------------------------------------------------|
 
 Functions are as follows:
-1.Cut the weeds
-2.Collect waste
+
+1. Cut the weeds
+2. Collect waste
 
 **_1.3.3 problem Definition 3:_**
 
