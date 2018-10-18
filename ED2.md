@@ -33,6 +33,8 @@
 ### 2.5 Solutions for Defined Problem Definitions:
 
 ### Concept 1 -
+![](https://user-images.githubusercontent.com/42719191/47159064-a1a6d880-d30a-11e8-8220-cb9b08611c00.PNG)
+
 **Description:**
 1.	The machine is used to cut the weeds in large quantities and it will be dumped in the waste box.
 2.	Through the radio waves transmission, the robot is autonomously controlled.
