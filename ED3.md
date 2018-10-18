@@ -1,2 +1,1 @@
-# Schematic representation:
- ![](https://user-images.githubusercontent.com/42743426/46582247-764a0100-ca61-11e8-8108-69172fc2f1c1.PNG)
+![](https://user-images.githubusercontent.com/42719191/47160627-fe57c280-d30d-11e8-9740-416e5abd126e.PNG)
