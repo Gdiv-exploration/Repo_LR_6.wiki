@@ -26,7 +26,7 @@
 ### 2.4 Morphological Chart:
 |Function|Mean 1|Mean 2|Mean 3|mean 4|
 |---|----|----|----|----|
-|**1.SENSOR**|IR Sensor|------|------|------|
+|**1.SENSOR**|IR Sensor|ultrasonic sensor|------|------|
 |**2.MOVEMENT**|Propellers|Wheels|
 |**3.COLLECTION**|Container|Mesh|------|------|
 
