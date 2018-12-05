@@ -27,7 +27,7 @@
 |Function|Mean 1|Mean 2|Mean 3|mean 4|
 |---|----|----|----|----|
 |**1.SENSOR**|IR Sensor|------|------|------|
-|**2.MOVEMENT**|Propellers|Wheels|Rudder|Track-Belt|
+|**2.MOVEMENT**|Propellers|Wheels|
 |**3.COLLECTION**|Container|Mesh|------|------|
 
 ### 2.5 Solutions for Defined Problem Definitions:
@@ -36,7 +36,7 @@
 ![](https://user-images.githubusercontent.com/42719191/47159064-a1a6d880-d30a-11e8-8220-cb9b08611c00.PNG)
 
 **Description:**
-1.	The machine is used to cut the weeds in large quantities and it will be dumped in the waste box.
+1.	The machine is used to collect waste and it will be dumped in the waste box.
 2.	Through the radio waves transmission, the robot is autonomously controlled.
 3.	It has sensors that can detect the waste and the weeds.
 
@@ -55,10 +55,9 @@
 ![](https://user-images.githubusercontent.com/42719191/47159335-43c6c080-d30b-11e8-964f-c82fc98aac52.PNG)
 
 **Description:**
-1.	Detects the waste and moves towards it.
-2.	The track-belt system collects the waste and stores it in a mesh.
-3.	Cutters cut the mesh.
-4.	Is highly mobile.
+1.	Detects obstacles.
+2.	Moves over the waste to collect.
+3.	Is highly mobile.
 
 
 ### Concept 4 -
@@ -74,7 +73,7 @@
 
 |Objectives|Weightage|
 |---|---|
-|1. **EFFECTIVENESS**|09|
+|``1. **EFFECTIVENESS**|09|
 |2. **ASSEMBLY**|05|
 |3. **COST**|05|
 |4. **PORTABILITY**|06|
