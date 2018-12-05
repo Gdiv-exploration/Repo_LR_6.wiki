@@ -52,7 +52,7 @@
 
 ### Concept 3 -
 
-![](https://user-images.githubusercontent.com/42719191/47159335-43c6c080-d30b-11e8-964f-c82fc98aac52.PNG)
+
 
 **Description:**
 1.	Detects obstacles.
