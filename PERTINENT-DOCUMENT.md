@@ -5,7 +5,7 @@
 
 **1. PROBLEM DEFINITION :**
 
-Need statement (4): Unkal Lake in Hubli is suffering from various pollution issues. Hubli-Dharwad Municipal Corporation is looking for robot which automatically sails through and cleans the lake.
+Need Statement(4): Unkal Lake in Hubli is suffering from various pollution issues. Hubli-Dharwad Muncipal corporation is looking for the robot which automatically sails through and clean the lake 
 
 **1.1 INTRODUCTION:**
 
