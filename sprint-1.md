@@ -15,3 +15,7 @@
 ## SPRINT 1 PLANNING PHASE
 
 ![](https://user-images.githubusercontent.com/42743426/49537743-c6bdcd80-f8ef-11e8-9fa5-0f841941b30b.png))
+
+## 3D MODEL
+
+
