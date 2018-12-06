@@ -12,6 +12,6 @@
 
 ![](https://user-images.githubusercontent.com/42743426/49514784-18983080-f8bb-11e8-85af-89843c37883e.jpg)
 
+## SPRINT 1 PLANNING PHASE
 
-https://user-images.githubusercontent.com/42743426/49537743-c6bdcd80-f8ef-11e8-9fa5-0f841941b30b.png)
-
+![](https://user-images.githubusercontent.com/42743426/49537743-c6bdcd80-f8ef-11e8-9fa5-0f841941b30b.png))
